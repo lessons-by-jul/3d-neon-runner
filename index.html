@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#090a18" />
+    <title>Neon Runner 3D</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="game">
+      <canvas id="scene" aria-label="Игра Neon Runner 3D"></canvas>
+
+      <div class="hud">
+        <div class="stat">
+          <span>Счёт</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span>Кристаллы</span>
+          <strong id="crystals">0</strong>
+        </div>
+        <div class="stat">
+          <span>Рекорд</span>
+          <strong id="best">0</strong>
+        </div>
+      </div>
+
+      <section id="start-screen" class="panel">
+        <p class="eyebrow">NEON DISTRICT // 01</p>
+        <h1>NEON<br /><span>RUNNER</span></h1>
+        <p>Уклоняйся от препятствий, собирай кристаллы и не сбавляй скорость.</p>
+        <button id="start-button" type="button">Запустить</button>
+        <small>← → или A D · Пробел для прыжка</small>
+      </section>
+
+      <section id="game-over" class="panel hidden">
+        <p class="eyebrow">СВЯЗЬ ПОТЕРЯНА</p>
+        <h2>Игра окончена</h2>
+        <p>Счёт: <strong id="final-score">0</strong></p>
+        <button id="restart-button" type="button">Ещё раз</button>
+      </section>
+
+      <div class="mobile-controls" aria-label="Управление">
+        <button id="left-button" type="button" aria-label="Влево">←</button>
+        <button id="jump-button" type="button" aria-label="Прыжок">↑</button>
+        <button id="right-button" type="button" aria-label="Вправо">→</button>
+      </div>
+    </main>
+
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
